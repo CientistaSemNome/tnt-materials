@@ -1,47 +1,58 @@
 # Ontologia de Trajetos Narrativos Temáticos
 
-Materiais suplementares para avaliação da ontologia TNT e de sua aplicação experimental na representação de uma narrativa curatorial com objetos culturais digitais.
+Materiais suplementares para avaliação da ontologia TNT e de sua aplicação experimental na representação de uma narrativa curatorial com objetos culturais digitais. Os materiais correspondem ao recorte apresentado no diagrama do artigo.
 
-O protótipo "Cinema e memória da Primeira Guerra Mundial" reúne onze objetos culturais, onze interpretações narrativas curatoriais e 39 articulações narrativo-curatoriais. O conjunto de dados preparado para a pesquisa contém 7.748 registros de objetos recuperados da Europeana.
+O TNT Cinema e Memória da Primeira Guerra Mundial reúne onze objetos culturais, onze interpretações narrativas curatoriais e 39 articulações narrativo-curatoriais. O corpus preparado contém 7.748 registros de objetos recuperados da Europeana.
 
 ## Organização dos arquivos
 
 | Pasta | Conteúdo |
 | --- | --- |
-| `TBox` | Arquivo `TBox.ttl`, com as declarações das classes, propriedades e relações da ontologia. |
-| `ABox` | Quatro arquivos Turtle: objetos culturais e entidades associadas; trajeto; interpretações; articulações. |
-| `Vocabulários Controlados` | Arquivo Turtle com sete esquemas SKOS: temas, agentes, lugares, coleções, categorias histórico-temáticas, direitos e tipos de articulação narrativo-curatorial. |
-| `Planilhas de dados curados` | Quatro arquivos CSV que organizam os objetos, o trajeto, as interpretações e as articulações. Os identificadores estabelecem referências entre os registros. |
-| `Planilhas auditáveis para uso de IA` | Três arquivos CSV para exame das categorias histórico-temáticas, de suas associações aos objetos e dos candidatos à composição do trajeto. |
-| `Consultas SPARQL` | Caderno com catorze questões de competência, explicações e consultas para examinar os dados representados. |
-| `Diagrama` | Modelo conceitual em formato editável `.drawio` e imagem PNG do diagrama utilizado no artigo. |
-| [Interpretações do TNT Cinema e Memória](<Interpretações do TNT Cinema e Memória/CinemaEMemoria.md>) | Introdução, quadro dos onze objetos, interpretações curatoriais integrais, fontes consultadas e encerramento do TNT Cinema e Memória da Primeira Guerra Mundial. Permite a leitura sem depender dos códigos ou dos arquivos RDF; não inclui as 39 articulações e suas justificativas. |
-| [Organização hierárquica dos tipos de articulação narrativo-curatorial](<Organização hierárquica dos tipos de articulação narrativo-curatorial/OrganizacaoDosTiposDeArticulacao.md>) | Quadro dos treze conceitos do vocabulário de articulações, com conceitos superiores, definições e exemplos de aplicação ou possibilidades ilustrativas. |
+| [TBox](TBox/TBox.ttl) | Dez classes próprias, duas classes reutilizadas da PROV-O (`prov:Entity` e `prov:Agent`), 30 propriedades de objeto e 28 propriedades de dados, incluindo propriedades externas reutilizadas. |
+| `ABox` | Quatro arquivos Turtle: `ABoxObjetos.ttl`, `ABoxTNT.ttl`, `ABoxInterpretacoes.ttl` e `ABoxArticulacoes.ttl`. Representam os objetos e suas entidades associadas, o trajeto, as interpretações e as articulações. |
+| [Vocabulários Controlados](<Vocabulários Controlados/VocabulariosControlados.ttl>) | Três esquemas SKOS: `WWIThemeScheme` (214 conceitos), `WWIRightsScheme` (14 conceitos) e `TNTArticulationScheme` (treze conceitos). |
+| `Planilhas de dados curados` | Quatro CSV: `OCD.csv` (7.748 linhas e 31 colunas), `TNT.csv` (uma linha e catorze colunas), `Interpretacoes.csv` (onze linhas e onze colunas) e `Articulacoes.csv` (39 linhas e treze colunas). As contagens de linhas não incluem os cabeçalhos. |
+| `Planilhas auditáveis para uso de IA` | Três CSV que documentam a criação e revisão de trinta categorias histórico-temáticas, a associação dos objetos a essas categorias e 68 candidatos à composição do trajeto. |
+| [Consultas SPARQL](<Consultas SPARQL/ConsultasSPARQL.md>) | Catorze questões de competência com suas consultas. Inclui os resultados fornecidos das execuções no GraphDB para QC1–QC5 e QC7–QC14; a QC6 apresenta a delimitação da demonstração no protótipo. |
+| [Diagrama](<Diagrama/Diagrama TNT artigo.png>) | Imagem PNG do modelo conceitual utilizado no artigo. |
+| [Interpretações do TNT Cinema e Memória](<Interpretações do TNT Cinema e Memória/CinemaEMemoria.md>) | Introdução, quadro dos onze objetos, interpretações integrais, fontes consultadas e encerramento do TNT. Permite a leitura sem depender dos códigos ou dos arquivos RDF; não inclui as 39 articulações e suas justificativas. |
+| [Organização hierárquica dos tipos de articulação narrativo-curatorial](<Organização hierárquica dos tipos de articulação narrativo-curatorial/OrganizacaoDosTiposDeArticulacao.md>) | Quadro dos treze conceitos do vocabulário de articulações, com conceitos superiores, definições e exemplos de aplicação ou possibilidades ilustrativas. As definições reproduzem o SKOS canônico. |
 
-Os arquivos da TBox, dos vocabulários e da ABox são componentes distintos. Os vocabulários organizam conceitos em SKOS; a TBox declara a estrutura ontológica; os módulos da ABox representam os recursos e suas relações.
+A TBox declara a estrutura ontológica; os vocabulários organizam conceitos em SKOS; os módulos da ABox representam os recursos e suas relações. O SKOS é a referência canônica das definições dos tipos de articulação; o quadro em Markdown é um suporte de leitura.
 
 ## Uso no GraphDB
 
-1. Crie um repositório vazio no GraphDB para esta aplicação experimental.
-2. Importe o arquivo `TBox/TBox.ttl`, o arquivo Turtle de `Vocabulários Controlados` e os quatro arquivos Turtle de `ABox` no mesmo repositório. Para executar as consultas sem ajustes de grafos, importe todos no grafo padrão.
-3. Abra o arquivo de `Consultas SPARQL` e copie o bloco de uma consulta, incluindo seus prefixos, para o editor SPARQL do GraphDB. Não cole o caderno inteiro, pois ele também contém explicações em linguagem natural.
-4. Execute a consulta e examine a tabela de resultados. Repita o procedimento para as demais questões aplicáveis.
+1. Crie um repositório vazio, exclusivo para os materiais do artigo. Nas execuções documentadas foi utilizado o repositório `artigo_TNT`, com o ruleset `RDFS-Plus (Optimized)`.
+2. Importe os seis arquivos Turtle abaixo no mesmo repositório, no grafo padrão, para executar as consultas sem ajustes de grafos.
 
-As planilhas CSV permitem conferir os dados tabulares que correspondem aos recursos instanciados. Não é necessário importá-las para executar as consultas sobre os arquivos Turtle fornecidos.
+```text
+TBox/TBox.ttl
+Vocabulários Controlados/VocabulariosControlados.ttl
+ABox/ABoxObjetos.ttl
+ABox/ABoxTNT.ttl
+ABox/ABoxInterpretacoes.ttl
+ABox/ABoxArticulacoes.ttl
+```
 
-O repositório disponibiliza arquivos para execução em ambiente próprio, não um serviço público de consulta. O caderno não contém uma exportação completa das respostas; os resultados são produzidos no ambiente em que as consultas forem executadas.
+3. Abra [ConsultasSPARQL.md](<Consultas SPARQL/ConsultasSPARQL.md>) e copie o bloco de uma consulta, incluindo seus prefixos, para o editor SPARQL do GraphDB. Não cole o documento inteiro.
+4. Execute a consulta e compare a tabela retornada com o resultado documentado. Os identificadores nos blocos `VALUES` selecionam o trajeto, os objetos ou as construções curatoriais utilizados em cada exemplo.
+
+As planilhas CSV permitem conferir os dados tabulares. Não é necessário importá-las para executar as consultas sobre os arquivos Turtle. O repositório disponibiliza arquivos para execução em ambiente próprio, não um serviço público de consulta.
 
 ## Representação e limites
 
-- As interpretações registram a leitura de um objeto no contexto do trajeto; as articulações registram aproximações entre dois objetos, com tipos, justificativas e informações de proveniência.
-- A aplicação contém apenas uma narrativa. A questão de competência 6, que exige comparar articulações entre narrativas distintas, não dispõe desse cenário nos dados atuais.
-- As categorias histórico-temáticas do esquema `WWIEventScheme` não devem ser confundidas com acontecimentos históricos individualizados. A distinção entre essas representações constitui um ponto de refinamento da aplicação.
-- As planilhas de auditoria apoiam o exame crítico dos procedimentos assistidos por IA. Sua disponibilização não constitui validação automática das classificações ou das candidaturas.
-- O modelo conceitual pode contemplar elementos de ampliação. Para verificar as declarações implementadas, consulte a TBox e os dados da ABox.
+- As interpretações registram a leitura de um objeto no contexto do trajeto. As articulações relacionam dois objetos, com tipo, justificativa e informações de proveniência.
+- A responsabilidade pelas interpretações e articulações é representada por `prov:Agent`, as atribuições por `prov:wasAttributedTo`, as derivações por `prov:wasDerivedFrom` e as datas de criação por `dcterms:created`. Essa função de responsabilidade não se confunde com a contextualização dos objetos por `tnt:Agent`.
+- A proveniência distingue fontes diretas das articulações e fontes das interpretações utilizadas em sua elaboração. Recuperar as fontes de uma interpretação não significa que todas tenham fundamentado diretamente cada articulação da qual ela participa.
+- As cardinalidades apresentadas no diagrama são propostas, não implementadas como restrições OWL na TBox.
+- Apenas um TNT está materializado. A QC6 exige comparar articulações entre narrativas distintas; essa possibilidade não foi demonstrada empiricamente no protótipo.
+- As planilhas incluem identificadores e campos auxiliares de mapeamento. A coluna `provenanceNote`, em `Articulacoes.csv`, é documentação textual complementar da fundamentação das articulações, não uma propriedade da ontologia nem um campo convertido em RDF.
+- As auditorias de IA documentam procedimentos de preparação e seleção. As categorias histórico-temáticas nelas registradas não constituem um quarto esquema SKOS distribuído neste recorte. Os esquemas auxiliares de agentes, lugares, coleções e categorias histórico-temáticas não integram este arquivo de vocabulários; as instâncias contextuais de agentes, lugares, coleções e eventos permanecem nas ABoxes.
+- Nenhuma das três planilhas de auditoria documenta a criação dos treze tipos de articulação narrativo-curatorial, que constituem uma elaboração autoral do pesquisador. A disponibilização das auditorias não valida automaticamente as classificações ou as candidaturas.
 
 ## Versão para avaliação
 
-Os identificadores de autoria foram pseudonimizados como `curador_001`. As IRIs locais utilizam a base neutra `https://example.org/tnt/`, aplicada também às referências nas planilhas e consultas. Essas IRIs identificam recursos desta versão e não indicam um serviço disponível nesse endereço.
+O responsável pela curadoria é representado pelo identificador pseudonimizado `curador_001`. As IRIs locais utilizam a base neutra `https://example.org/tnt/`, aplicada também às referências nas planilhas e consultas. Essas IRIs identificam recursos desta versão e não indicam um serviço disponível nesse endereço.
 
 As relações de atribuição e derivação foram preservadas para permitir o exame da proveniência sem divulgar a identidade pessoal responsável pela curadoria. As referências documentais externas permanecem como fontes para conferência.
 

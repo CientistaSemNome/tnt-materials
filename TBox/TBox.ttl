@@ -69,9 +69,6 @@ prov:Entity a owl:Class ;
 	rdfs:comment "Nesta ontologia, é reutilizada como superclasse das interpretações e articulações narrativas curatoriais e para representar as entidades utilizadas como suas fontes, incluindo registros catalográficos da Europeana, realizações digitais dos filmes observados, interpretações curatoriais e fontes documentais externas. As relações de derivação são registradas por prov:wasDerivedFrom."@pt .
 prov:Agent a owl:Class ;
 	rdfs:comment "Nesta ontologia, é reutilizada para identificar os responsáveis pelas interpretações e articulações narrativas curatoriais, relacionados a elas por prov:wasAttributedTo. Não se confunde automaticamente com tnt:Agent, utilizada para os agentes associados aos objetos culturais e seus contextos."@pt .
-prov:Person a owl:Class ;
-	rdfs:subClassOf prov:Agent ;
-	rdfs:comment "Subclasse de prov:Agent reutilizada para representar pessoas responsáveis pelas interpretações e articulações narrativas curatoriais. No protótipo atual, identifica o pesquisador responsável pela curadoria como autor das interpretações e articulações, sem restringir a classe exclusivamente a ele."@pt .
 
 tnt:Agent
 	rdf:type owl:Class ;
@@ -437,12 +434,6 @@ rdfs:label "tem tema"@pt ;
 rdfs:label "has theme"@en ;
 rdfs:comment "Relaciona um objeto cultural a um conceito temático de vocabulário controlado."@pt .
 
-tnt:hasObjectType a owl:ObjectProperty ;
-rdfs:domain tnt:CulturalObject ;
-rdfs:range skos:Concept ;
-rdfs:label "tem tipo de objeto"@pt ;
-rdfs:label "has object type"@en ;
-rdfs:comment "Relaciona um objeto cultural a um conceito de tipo de objeto, como cartaz, fotografia, manuscrito, filme ou objeto tridimensional."@pt .
 
 tnt:participatesInNarrative a owl:ObjectProperty ;
 rdfs:domain tnt:CulturalObject ;
@@ -463,12 +454,6 @@ rdfs:label "realizes"@en ;
 rdfs:comment "Relaciona uma realização digital ao objeto cultural que ela materializa ou representa digitalmente."@pt ;
 	owl:inverseOf tnt:hasMediaRealization .
 
-tnt:hasMediaType a owl:ObjectProperty ;
-rdfs:domain tnt:MediaRealization ;
-rdfs:range skos:Concept ;
-rdfs:label "tem tipo de mídia"@pt ;
-rdfs:label "has media type"@en ;
-rdfs:comment "Relaciona uma realização digital a um conceito de tipo de mídia, como imagem, texto, vídeo, áudio ou objeto 3D."@pt .
 
 tnt:hasRightsStatus a owl:ObjectProperty ;
 rdfs:domain tnt:MediaRealization ;
@@ -477,12 +462,6 @@ rdfs:label "tem status de direitos"@pt ;
 rdfs:label "has rights status"@en ;
 rdfs:comment "Relaciona uma realização digital a um conceito de status de direitos de uso."@pt .
 
-tnt:hasLanguage a owl:ObjectProperty ;
-rdfs:domain tnt:MediaRealization ;
-rdfs:range skos:Concept ;
-rdfs:label "tem idioma"@pt ;
-rdfs:label "has language"@en ;
-rdfs:comment "Relaciona uma realização digital a um conceito de idioma."@pt .
 
 tnt:providedBy a owl:ObjectProperty ;
 rdfs:domain tnt:MediaRealization ;
@@ -617,12 +596,6 @@ prov:wasAttributedTo a owl:ObjectProperty ;
 # Object Properties — Place
 ################################################################################################################
 
-tnt:hasCountry a owl:ObjectProperty ;
-rdfs:domain tnt:Place ;
-rdfs:range skos:Concept ;
-rdfs:label "tem país"@pt ;
-rdfs:label "has country"@en ;
-rdfs:comment "Relaciona um lugar a um conceito de país em vocabulário controlado."@pt .
 
 ################################################################################################################
 # Object Properties — Event

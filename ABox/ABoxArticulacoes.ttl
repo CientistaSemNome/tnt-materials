@@ -561,7 +561,7 @@ rec:cna_0039
   dcterms:created "2026-10-20"^^xsd:date .
 
 # Tipagem das entidades de fonte e da pessoa responsável.
-rec:curador_001 a prov:Person .
+rec:curador_001 a prov:Agent .
 
 <https://example.org/tnt/resource/cni_0001> a prov:Entity .
 <https://example.org/tnt/resource/cni_0002> a prov:Entity .

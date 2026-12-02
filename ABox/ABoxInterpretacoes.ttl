@@ -25,7 +25,7 @@ Em complemento aos metadados da Europeana, a LC informa que o funeral ocorreu em
     <https://history.state.gov/historicaldocuments/frus1915Supp/d603>, <https://history.state.gov/historicaldocuments/frus1915Supp/persons#p_FW1>,
     <https://www.revistaatalante.com/index.php/atalante/article/view/300>, <http://paginapessoal.utfpr.edu.br/cfernandes/linguagem-visual-2/textos/historia-do-cinema-mundial.pdf> .
 
-rec:curador_001 a prov:Person .
+rec:curador_001 a prov:Agent .
 
 <https://www.europeana.eu/item/08622/IWM_655a> a prov:Entity .
 
