@@ -1,0 +1,596 @@
+@base <https://example.org/tnt/resource/> .
+@prefix rec: <https://example.org/tnt/resource/> .
+@prefix tnt: <https://example.org/tnt/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+
+rec:cna_0001 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "A passagem do OCD \"LEST WE FORGET\", datado de 1918, ao OCD \"Les Fêtes de la Victoire\", de 1919, integra a organização cronológica intencional do TNT-1, permitindo acompanhar a construção cinematográfica da memória da Primeira Guerra Mundial do último ano do conflito ao pós-guerra."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_3387;
+  tnt:targetObject rec:ocd-ww1-propaganda_0057;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/ChronologicalSequence> .
+
+rec:cna_0002 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "A passagem do OCD \"Les Fêtes de la Victoire\" ao OCD \"The World’s Greatest Story — Episode 1\", ambos datados de 1919, integra a organização cronológica intencional do TNT-1. A posição relativa dos dois objetos no mesmo ano foi definida pela curadoria, sem pressupor uma precedência temporal não estabelecida pela datação disponível."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_0057;
+  tnt:targetObject rec:ocd-ww1-propaganda_3308;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/ChronologicalSequence> .
+
+rec:cna_0003 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "A passagem do OCD \"The World’s Greatest Story — Episode 1\", datado de 1919, ao OCD \"Datorie si sacrificiu\", de 1925, integra a organização cronológica intencional do TNT-1, permitindo acompanhar formas de construção cinematográfica da memória da Primeira Guerra Mundial ao longo do pós-guerra."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_3308;
+  tnt:targetObject rec:ocd-ww1-propaganda_2663;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/ChronologicalSequence> .
+
+rec:cna_0004 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "A passagem do OCD \"Datorie si sacrificiu\", datado de 1925, ao OCD \"Blockade... und U-Boot-Krieg\", de 1929, integra a organização cronológica intencional do TNT-1, dando continuidade ao percurso pelas formas de construção cinematográfica da memória da Primeira Guerra Mundial no período entreguerras."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_2663;
+  tnt:targetObject rec:ocd-ww1-propaganda_2524;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/ChronologicalSequence> .
+
+rec:cna_0005 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "A passagem do OCD \"Blockade... und U-Boot-Krieg\", datado de 1929, ao OCD \"Inhuldiging van standbeeld gn. Jacques\", de 1930, integra a organização cronológica intencional do TNT-1, conduzindo o percurso das produções do final da década de 1920 às do início da década de 1930."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_2524;
+  tnt:targetObject rec:ocd-ww1-propaganda_2532;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/ChronologicalSequence> .
+
+rec:cna_0006 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "A passagem do OCD \"Inhuldiging van standbeeld gn. Jacques\", datado de 1930, ao OCD \"Ecaterina Teodoroiu\", de 1931, integra a organização cronológica intencional do TNT-1, dando continuidade ao percurso pela construção cinematográfica da memória da Primeira Guerra Mundial no início da década de 1930."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_2532;
+  tnt:targetObject rec:ocd-ww1-propaganda_2664;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/ChronologicalSequence> .
+
+rec:cna_0007 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "A passagem do OCD \"Ecaterina Teodoroiu\", datado de 1931, ao OCD \"PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUIDEN\", de 1932, integra a organização cronológica intencional do TNT-1, dando continuidade ao percurso pela construção cinematográfica da memória da Primeira Guerra Mundial no período entreguerras."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_2664;
+  tnt:targetObject rec:ocd-ww1-propaganda_2585;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/ChronologicalSequence> .
+
+rec:cna_0008 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "A passagem do OCD \"PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUIDEN\", datado de 1932, ao OCD \"WITH OUR BOYS IN FRANCE\", de 1933, integra a organização cronológica intencional do TNT-1, dando continuidade ao percurso pela construção cinematográfica da memória da Primeira Guerra Mundial no período entreguerras."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_2585;
+  tnt:targetObject rec:ocd-ww1-propaganda_3262;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/ChronologicalSequence> .
+
+rec:cna_0009 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "A passagem do OCD \"WITH OUR BOYS IN FRANCE\", datado de 1933, ao OCD \"the FIRST WORLD WAR\", de 1934, integra a organização cronológica intencional do TNT-1, dando continuidade ao percurso pela construção cinematográfica da memória da Primeira Guerra Mundial no período entreguerras."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_3262;
+  tnt:targetObject rec:ocd-ww1-propaganda_3348;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/ChronologicalSequence> .
+
+rec:cna_0010 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "A passagem do OCD \"the FIRST WORLD WAR\", datado de 1934, ao OCD \"INDEPENDENCIA (sic) TXECOSLOVACA, LA\", de 1938, integra a organização cronológica intencional do TNT-1, conduzindo o percurso ao seu último objeto, situado no ano anterior ao início da Segunda Guerra Mundial."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_3348;
+  tnt:targetObject rec:ocd-ww1-propaganda_2561;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/ChronologicalSequence> .
+
+rec:cna_0011 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "As interpretações de \"LEST WE FORGET\" e \"Blockade... und U-Boot-Krieg\" compartilham temática por abordarem a guerra naval e submarina da Primeira Guerra Mundial. Esse contexto comum permite relacionar a rememoração do naufrágio do Lusitania à narrativa sobre o bloqueio e a guerra submarina, sem afirmar que os dois filmes retratem o mesmo acontecimento."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_3387;
+  tnt:targetObject rec:ocd-ww1-propaganda_2524;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/SharedTheme> .
+
+rec:cna_0012 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "As interpretações de \"LEST WE FORGET\" e \"Blockade... und U-Boot-Krieg\" articulam perspectivas alternativas por evidenciarem diferentes enquadramentos da guerra naval e submarina. \"LEST WE FORGET\" apresenta o sofrimento das vítimas do Lusitania e condena o ataque alemão; \"Blockade... und U-Boot-Krieg\" apresenta a atuação submarina alemã como reação ao bloqueio britânico. A aproximação permite examinar como os filmes constroem memórias distintas desse contexto."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_3387;
+  tnt:targetObject rec:ocd-ww1-propaganda_2524;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/AlternativePerspective> .
+
+rec:cna_0013 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "A interpretação de \"Blockade... und U-Boot-Krieg\" aprofunda o conteúdo introduzido na interpretação de \"LEST WE FORGET\" ao desenvolver as regras, fases e datas da guerra submarina. Essa retomada amplia a compreensão do contexto em que ocorreu o naufrágio do Lusitania, sem afirmar que o filme alemão trate diretamente desse acontecimento."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_3387;
+  tnt:targetObject rec:ocd-ww1-propaganda_2524;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/ContentDeepening> .
+
+rec:cna_0014 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "As interpretações de \"Inhuldiging van standbeeld gn. Jacques\" e \"PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUIDEN\" compartilham localização por abordarem cerimônias realizadas em Diksmuide, na Bélgica. A aproximação situa no mesmo espaço urbano a inauguração do monumento a Jacques de Dixmude e a Peregrinação do Yser, permitindo relacionar os lugares de memória apresentados pelos dois filmes."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_2532;
+  tnt:targetObject rec:ocd-ww1-propaganda_2585;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/SharedLocation> .
+
+rec:cna_0015 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "As interpretações de \"Inhuldiging van standbeeld gn. Jacques\" e \"PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUIDEN\" articulam perspectivas alternativas por evidenciarem diferentes enquadramentos da memória pública da Primeira Guerra Mundial. \"Inhuldiging van standbeeld gn. Jacques\" apresenta a consagração individual de um general em uma cerimônia oficial e militar; \"PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUIDEN\" registra a rememoração coletiva dos soldados flamengos, associada à afirmação de uma identidade política e de suas reivindicações. A aproximação permite examinar como os dois filmes mobilizam diferentes protagonistas e projetos políticos na construção dessa memória."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_2532;
+  tnt:targetObject rec:ocd-ww1-propaganda_2585;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/AlternativePerspective> .
+
+rec:cna_0016 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "A interpretação de \"the FIRST WORLD WAR\" estabelece uma recapitulação histórica em relação a \"LEST WE FORGET\" ao retomar a guerra marítima e submarina nos capítulos IV e VI do documentário. Essa aproximação situa a rememoração do naufrágio do Lusitania em uma retrospectiva mais ampla da Primeira Guerra Mundial, sem afirmar que esses capítulos mencionem especificamente o navio ou utilizem as mesmas imagens de \"LEST WE FORGET\"."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_3348;
+  tnt:targetObject rec:ocd-ww1-propaganda_3387;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/HistoricalRecapitulation> .
+
+rec:cna_0017 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "A interpretação de \"the FIRST WORLD WAR\" estabelece uma recapitulação histórica em relação a \"Les Fêtes de la Victoire\" ao abordar o Armistício e o estabelecimento da paz no capítulo XI do documentário. Essa aproximação situa a celebração da vitória registrada em Paris em 1919 no contexto do encerramento da Primeira Guerra Mundial, sem afirmar que o capítulo apresente a mesma cerimônia."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_3348;
+  tnt:targetObject rec:ocd-ww1-propaganda_0057;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/HistoricalRecapitulation> .
+
+rec:cna_0018 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "A interpretação de \"the FIRST WORLD WAR\" estabelece uma recapitulação histórica em relação a \"The World’s Greatest Story — Episode 1\" ao abordar o início da guerra e a mobilização militar no capítulo III do documentário. Essa aproximação relaciona a representação britânica do início do conflito a uma retrospectiva mais ampla da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_3348;
+  tnt:targetObject rec:ocd-ww1-propaganda_3308;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/HistoricalRecapitulation> .
+
+rec:cna_0019 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "A interpretação de \"the FIRST WORLD WAR\" estabelece uma recapitulação histórica em relação a \"Blockade... und U-Boot-Krieg\" ao retomar a guerra marítima e submarina nos capítulos IV e VI do documentário. Essa aproximação situa a narrativa alemã sobre o bloqueio e a guerra submarina em uma retrospectiva mais ampla do conflito, sem pressupor que os filmes adotem a mesma perspectiva ou apresentem os mesmos acontecimentos."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_3348;
+  tnt:targetObject rec:ocd-ww1-propaganda_2524;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/HistoricalRecapitulation> .
+
+rec:cna_0020 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "A interpretação de \"the FIRST WORLD WAR\" estabelece uma recapitulação histórica em relação a \"WITH OUR BOYS IN FRANCE\" ao abordar a entrada e a expansão das forças norte-americanas na Europa nos capítulos VI e VII do documentário e os combates de 1918 nos capítulos IX e X da mesma obra. As cenas de retorno dos soldados apresentadas por \"WITH OUR BOYS IN FRANCE\" também se aproximam tematicamente do encerramento da guerra e do estabelecimento da paz no capítulo XI do documentário, embora seu resumo nos metadados não mencione explicitamente esse retorno."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_3348;
+  tnt:targetObject rec:ocd-ww1-propaganda_3262;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/HistoricalRecapitulation> .
+
+rec:cna_0021 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "As interpretações de \"the FIRST WORLD WAR\" e \"INDEPENDENCIA (sic) TXECOSLOVACA, LA\" estabelecem uma continuidade histórica ao relacionarem a advertência sobre o crescimento do militarismo e a ameaça de uma nova guerra, apresentada pelo filme de 1934, à expansão nazista sobre a Áustria abordada pelo cinejornal de 1938. A aproximação permite acompanhar como a memória da Primeira Guerra Mundial é mobilizada para interpretar conjunturas sucessivas do período entreguerras."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_3348;
+  tnt:targetObject rec:ocd-ww1-propaganda_2561;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/HistoricalContinuity> .
+
+rec:cna_0022 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "As interpretações de \"The World’s Greatest Story — Episode 1\" e \"Datorie si sacrificiu\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_3308;
+  tnt:targetObject rec:ocd-ww1-propaganda_2663;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/SharedContentRepresentation> .
+
+rec:cna_0023 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "As interpretações de \"The World’s Greatest Story — Episode 1\" e \"Blockade... und U-Boot-Krieg\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_3308;
+  tnt:targetObject rec:ocd-ww1-propaganda_2524;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/SharedContentRepresentation> .
+
+rec:cna_0024 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "As interpretações de \"The World’s Greatest Story — Episode 1\" e \"Ecaterina Teodoroiu\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_3308;
+  tnt:targetObject rec:ocd-ww1-propaganda_2664;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/SharedContentRepresentation> .
+
+rec:cna_0025 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "As interpretações de \"The World’s Greatest Story — Episode 1\" e \"WITH OUR BOYS IN FRANCE\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_3308;
+  tnt:targetObject rec:ocd-ww1-propaganda_3262;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/SharedContentRepresentation> .
+
+rec:cna_0026 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "As interpretações de \"The World’s Greatest Story — Episode 1\" e \"the FIRST WORLD WAR\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_3308;
+  tnt:targetObject rec:ocd-ww1-propaganda_3348;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/SharedContentRepresentation> .
+
+rec:cna_0027 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "As interpretações de \"Datorie si sacrificiu\" e \"Blockade... und U-Boot-Krieg\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_2663;
+  tnt:targetObject rec:ocd-ww1-propaganda_2524;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/SharedContentRepresentation> .
+
+rec:cna_0028 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "As interpretações de \"Datorie si sacrificiu\" e \"Ecaterina Teodoroiu\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_2663;
+  tnt:targetObject rec:ocd-ww1-propaganda_2664;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/SharedContentRepresentation> .
+
+rec:cna_0029 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "As interpretações de \"Datorie si sacrificiu\" e \"WITH OUR BOYS IN FRANCE\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_2663;
+  tnt:targetObject rec:ocd-ww1-propaganda_3262;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/SharedContentRepresentation> .
+
+rec:cna_0030 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "As interpretações de \"Datorie si sacrificiu\" e \"the FIRST WORLD WAR\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_2663;
+  tnt:targetObject rec:ocd-ww1-propaganda_3348;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/SharedContentRepresentation> .
+
+rec:cna_0031 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "As interpretações de \"Blockade... und U-Boot-Krieg\" e \"Ecaterina Teodoroiu\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_2524;
+  tnt:targetObject rec:ocd-ww1-propaganda_2664;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/SharedContentRepresentation> .
+
+rec:cna_0032 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "As interpretações de \"Blockade... und U-Boot-Krieg\" e \"WITH OUR BOYS IN FRANCE\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_2524;
+  tnt:targetObject rec:ocd-ww1-propaganda_3262;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/SharedContentRepresentation> .
+
+rec:cna_0033 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "As interpretações de \"Blockade... und U-Boot-Krieg\" e \"the FIRST WORLD WAR\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_2524;
+  tnt:targetObject rec:ocd-ww1-propaganda_3348;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/SharedContentRepresentation> .
+
+rec:cna_0034 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "As interpretações de \"Ecaterina Teodoroiu\" e \"WITH OUR BOYS IN FRANCE\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_2664;
+  tnt:targetObject rec:ocd-ww1-propaganda_3262;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/SharedContentRepresentation> .
+
+rec:cna_0035 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "As interpretações de \"Ecaterina Teodoroiu\" e \"the FIRST WORLD WAR\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_2664;
+  tnt:targetObject rec:ocd-ww1-propaganda_3348;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/SharedContentRepresentation> .
+
+rec:cna_0036 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "As interpretações de \"WITH OUR BOYS IN FRANCE\" e \"the FIRST WORLD WAR\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_3262;
+  tnt:targetObject rec:ocd-ww1-propaganda_3348;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/SharedContentRepresentation> .
+
+rec:cna_0037 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "As interpretações de \"Inhuldiging van standbeeld gn. Jacques\" e \"PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUIDEN\" compartilham formato cinematográfico por serem cinejornais. A aproximação permite examinar como esse formato registra cerimônias e acontecimentos e participa da construção da memória da Primeira Guerra Mundial em diferentes contextos políticos."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_2532;
+  tnt:targetObject rec:ocd-ww1-propaganda_2585;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/SharedCinematicFormat> .
+
+rec:cna_0038 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "As interpretações de \"Inhuldiging van standbeeld gn. Jacques\" e \"INDEPENDENCIA (sic) TXECOSLOVACA, LA\" compartilham formato cinematográfico por serem cinejornais. A aproximação permite examinar como esse formato registra cerimônias e acontecimentos e participa da construção da memória da Primeira Guerra Mundial em diferentes contextos políticos."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_2532;
+  tnt:targetObject rec:ocd-ww1-propaganda_2561;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/SharedCinematicFormat> .
+
+rec:cna_0039 a tnt:CuratorialNarrativeArticulation;
+  tnt:curatorialRationale "As interpretações de \"PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUIDEN\" e \"INDEPENDENCIA (sic) TXECOSLOVACA, LA\" compartilham formato cinematográfico por serem cinejornais. A aproximação permite examinar como esse formato registra cerimônias e acontecimentos e participa da construção da memória da Primeira Guerra Mundial em diferentes contextos políticos."@pt;
+  tnt:sourceObject rec:ocd-ww1-propaganda_2585;
+  tnt:targetObject rec:ocd-ww1-propaganda_2561;
+  tnt:occursInNarrative rec:mn_0001;
+  tnt:hasArticulationType <../articulations/SharedCinematicFormat> .
+
+
+# Proveniência e datação adicionadas diretamente em 09/11/2026.
+# A data comum das CNA é uma convenção retrospectiva aprovada pelo pesquisador.
+# Os JSON de mapeamento anteriores não contêm esta atualização.
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+rec:cna_0001
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://www.europeana.eu/item/08622/IWM_655a>,
+    <https://www.europeana.eu/item/08604/_filmportal_de_node_1224943> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0002
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://www.europeana.eu/item/08604/_filmportal_de_node_1224943>,
+    <https://www.europeana.eu/item/08622/IWM_420_01_2> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0003
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://www.europeana.eu/item/08622/IWM_420_01_2>,
+    <https://www.europeana.eu/item/08630/1037479000000275131> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0004
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://www.europeana.eu/item/08630/1037479000000275131>,
+    <https://www.europeana.eu/item/08614/cat7994> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0005
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://www.europeana.eu/item/08614/cat7994>,
+    <https://www.europeana.eu/item/08623/12994> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0006
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://www.europeana.eu/item/08623/12994>,
+    <https://www.europeana.eu/item/08630/1037479000000275144> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0007
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://www.europeana.eu/item/08630/1037479000000275144>,
+    <https://www.europeana.eu/item/08623/13076> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0008
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://www.europeana.eu/item/08623/13076>,
+    <https://www.europeana.eu/item/08622/IWM_1079> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0009
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://www.europeana.eu/item/08622/IWM_1079>,
+    <https://www.europeana.eu/item/08622/IWM_484> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0010
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://www.europeana.eu/item/08622/IWM_484>,
+    <https://www.europeana.eu/item/08641/1037479000000476499> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0011
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://example.org/tnt/resource/mr_wwi_propaganda_3387>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_2524>,
+    <https://example.org/tnt/resource/cni_0001>,
+    <https://example.org/tnt/resource/cni_0005> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0012
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://example.org/tnt/resource/mr_wwi_propaganda_3387>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_2524>,
+    <https://example.org/tnt/resource/cni_0001>,
+    <https://example.org/tnt/resource/cni_0005> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0013
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://example.org/tnt/resource/mr_wwi_propaganda_3387>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_2524>,
+    <https://example.org/tnt/resource/cni_0001>,
+    <https://example.org/tnt/resource/cni_0005> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0014
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://www.europeana.eu/item/08623/12994>,
+    <https://www.europeana.eu/item/08623/13076> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0015
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://example.org/tnt/resource/cni_0006>,
+    <https://example.org/tnt/resource/cni_0008> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0016
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://example.org/tnt/resource/cni_0010>,
+    <https://example.org/tnt/resource/cni_0001> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0017
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://example.org/tnt/resource/cni_0010>,
+    <https://example.org/tnt/resource/cni_0002> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0018
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://example.org/tnt/resource/cni_0010>,
+    <https://example.org/tnt/resource/cni_0003> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0019
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://example.org/tnt/resource/cni_0010>,
+    <https://example.org/tnt/resource/cni_0005> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0020
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://example.org/tnt/resource/cni_0010>,
+    <https://example.org/tnt/resource/cni_0009> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0021
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://example.org/tnt/resource/cni_0010>,
+    <https://example.org/tnt/resource/cni_0011> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0022
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://www.europeana.eu/item/08622/IWM_420_01_2>,
+    <https://www.europeana.eu/item/08630/1037479000000275131>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_3308>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_2663> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0023
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://www.europeana.eu/item/08622/IWM_420_01_2>,
+    <https://www.europeana.eu/item/08614/cat7994>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_3308>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_2524> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0024
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://www.europeana.eu/item/08622/IWM_420_01_2>,
+    <https://www.europeana.eu/item/08630/1037479000000275144>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_3308>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_2664> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0025
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://www.europeana.eu/item/08622/IWM_420_01_2>,
+    <https://www.europeana.eu/item/08622/IWM_1079>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_3308>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_3262> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0026
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://www.europeana.eu/item/08622/IWM_420_01_2>,
+    <https://www.europeana.eu/item/08622/IWM_484>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_3308>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_3348> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0027
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://www.europeana.eu/item/08630/1037479000000275131>,
+    <https://www.europeana.eu/item/08614/cat7994>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_2663>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_2524> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0028
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://www.europeana.eu/item/08630/1037479000000275131>,
+    <https://www.europeana.eu/item/08630/1037479000000275144>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_2663>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_2664> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0029
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://www.europeana.eu/item/08630/1037479000000275131>,
+    <https://www.europeana.eu/item/08622/IWM_1079>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_2663>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_3262> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0030
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://www.europeana.eu/item/08630/1037479000000275131>,
+    <https://www.europeana.eu/item/08622/IWM_484>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_2663>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_3348> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0031
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://www.europeana.eu/item/08614/cat7994>,
+    <https://www.europeana.eu/item/08630/1037479000000275144>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_2524>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_2664> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0032
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://www.europeana.eu/item/08614/cat7994>,
+    <https://www.europeana.eu/item/08622/IWM_1079>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_2524>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_3262> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0033
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://www.europeana.eu/item/08614/cat7994>,
+    <https://www.europeana.eu/item/08622/IWM_484>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_2524>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_3348> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0034
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://www.europeana.eu/item/08630/1037479000000275144>,
+    <https://www.europeana.eu/item/08622/IWM_1079>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_2664>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_3262> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0035
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://www.europeana.eu/item/08630/1037479000000275144>,
+    <https://www.europeana.eu/item/08622/IWM_484>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_2664>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_3348> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0036
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://www.europeana.eu/item/08622/IWM_1079>,
+    <https://www.europeana.eu/item/08622/IWM_484>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_3262>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_3348> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0037
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://www.europeana.eu/item/08623/12994>,
+    <https://www.europeana.eu/item/08623/13076>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_2532>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_2585> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0038
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://www.europeana.eu/item/08623/12994>,
+    <https://www.europeana.eu/item/08641/1037479000000476499>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_2532>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_2561> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+rec:cna_0039
+  prov:wasAttributedTo rec:curador_001 ;
+  prov:wasDerivedFrom <https://www.europeana.eu/item/08623/13076>,
+    <https://www.europeana.eu/item/08641/1037479000000476499>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_2585>,
+    <https://example.org/tnt/resource/mr_wwi_propaganda_2561> ;
+  dcterms:created "2026-10-20"^^xsd:date .
+
+# Tipagem das entidades de fonte e da pessoa responsável.
+rec:curador_001 a prov:Person .
+
+<https://example.org/tnt/resource/cni_0001> a prov:Entity .
+<https://example.org/tnt/resource/cni_0002> a prov:Entity .
+<https://example.org/tnt/resource/cni_0003> a prov:Entity .
+<https://example.org/tnt/resource/cni_0005> a prov:Entity .
+<https://example.org/tnt/resource/cni_0006> a prov:Entity .
+<https://example.org/tnt/resource/cni_0008> a prov:Entity .
+<https://example.org/tnt/resource/cni_0009> a prov:Entity .
+<https://example.org/tnt/resource/cni_0010> a prov:Entity .
+<https://example.org/tnt/resource/cni_0011> a prov:Entity .
+<https://example.org/tnt/resource/mr_wwi_propaganda_2524> a prov:Entity .
+<https://example.org/tnt/resource/mr_wwi_propaganda_2532> a prov:Entity .
+<https://example.org/tnt/resource/mr_wwi_propaganda_2561> a prov:Entity .
+<https://example.org/tnt/resource/mr_wwi_propaganda_2585> a prov:Entity .
+<https://example.org/tnt/resource/mr_wwi_propaganda_2663> a prov:Entity .
+<https://example.org/tnt/resource/mr_wwi_propaganda_2664> a prov:Entity .
+<https://example.org/tnt/resource/mr_wwi_propaganda_3262> a prov:Entity .
+<https://example.org/tnt/resource/mr_wwi_propaganda_3308> a prov:Entity .
+<https://example.org/tnt/resource/mr_wwi_propaganda_3348> a prov:Entity .
+<https://example.org/tnt/resource/mr_wwi_propaganda_3387> a prov:Entity .
+<https://www.europeana.eu/item/08604/_filmportal_de_node_1224943> a prov:Entity .
+<https://www.europeana.eu/item/08614/cat7994> a prov:Entity .
+<https://www.europeana.eu/item/08622/IWM_1079> a prov:Entity .
+<https://www.europeana.eu/item/08622/IWM_420_01_2> a prov:Entity .
+<https://www.europeana.eu/item/08622/IWM_484> a prov:Entity .
+<https://www.europeana.eu/item/08622/IWM_655a> a prov:Entity .
+<https://www.europeana.eu/item/08623/12994> a prov:Entity .
+<https://www.europeana.eu/item/08623/13076> a prov:Entity .
+<https://www.europeana.eu/item/08630/1037479000000275131> a prov:Entity .
+<https://www.europeana.eu/item/08630/1037479000000275144> a prov:Entity .
+<https://www.europeana.eu/item/08641/1037479000000476499> a prov:Entity .
+

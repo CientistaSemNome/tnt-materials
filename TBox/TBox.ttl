@@ -1,0 +1,674 @@
+﻿### início do código ttl ###
+
+@prefix wwitheme: <https://example.org/tnt/themes/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+@prefix tnt: <https://example.org/tnt/> .
+@prefix rec: <https://example.org/tnt/resource/> .
+
+#################################################################
+# Ontologia
+#################################################################
+
+<https://example.org/tnt/>
+a owl:Ontology ;
+rdfs:label "TNT Ontology"@en ;
+rdfs:label "Ontologia de Trajetos Narrativos Temáticos"@pt ;
+rdfs:comment "Ontology for representing thematic narrative trajectories over cultural heritage objects, their digital media realizations, and contextual entities such as events, places, agents and time periods."@en ;
+rdfs:comment "Ontologia para representação de Trajetos Narrativos Temáticos sobre objetos do patrimônio cultural, suas realizações digitais e entidades contextuais, tais como eventos, lugares, agentes e períodos temporais."@pt ;
+dcterms:description "Primeira aplicação experimental da ontologia utilizando objetos culturais recuperados da plataforma Europeana."@pt ;
+dcterms:description "First experimental application of the ontology using cultural heritage objects retrieved from the Europeana platform."@en .
+
+#################################################################
+# Classes e hierarquia de classes
+#################################################################
+
+tnt:CulturalObject
+	rdf:type owl:Class ;
+	rdfs:label "Cultural Object"@en ;
+	rdfs:label "Objeto Cultural"@pt ;
+	rdfs:comment "Represents a cultural heritage object described and organized within the ontology."@en ;
+	rdfs:comment "Representa um objeto do patrimônio cultural descrito e organizado na ontologia."@pt .
+
+tnt:MediaRealization
+	rdf:type owl:Class ;
+	rdfs:label "Media Realization"@en ;
+	rdfs:label "Realização da Mídia"@pt ;
+	rdfs:comment "Represents the digital realization of a cultural object, including files, images, documents or other media formats."@en ;
+	rdfs:comment "Representa a realização digital de um objeto cultural, incluindo arquivos, imagens, documentos ou outros formatos de mídia."@pt .
+
+tnt:MediaNarrative
+	rdf:type owl:Class ;
+	rdfs:label "Media Narrative"@en ;
+	rdfs:label "Narrativa Midiática"@pt ;
+	rdfs:comment "Represents a thematic narrative trajectory that connects cultural objects through shared themes, events, places, agents and temporal contexts."@en ;
+	rdfs:comment "Representa um Trajeto Narrativo Temático que articula objetos culturais em um percurso orientado por uma pergunta curatorial, explorando relações entre temas, eventos, lugares, agentes e contextos temporais."@pt .
+
+tnt:CuratorialNarrativeInterpretation
+	rdf:type owl:Class ;
+	rdfs:subClassOf prov:Entity ;
+	rdfs:label "Curatorial Narrative Interpretation"@en ;
+	rdfs:label "Interpretação narrativa curatorial"@pt ;
+	rdfs:comment "Representa a interpretação curatorial sobre um objeto cultural no contexto de uma narrativa específica, reunindo o texto curatorial, sua posição no trajeto, relações de proveniência e data de criação."@pt .
+
+tnt:CuratorialNarrativeArticulation
+	rdf:type owl:Class ;
+	rdfs:subClassOf prov:Entity ;
+	rdfs:label "Curatorial Narrative Articulation"@en ;
+	rdfs:label "Articulação narrativa curatorial"@pt ;
+	rdfs:comment "Representa uma articulação narrativo-curatorial entre dois objetos culturais no contexto de um Trajeto Narrativo Temático, com justificativa curatorial, responsabilidade, derivação e data de criação."@pt .
+
+# Classes externas reutilizadas de PROV-O para a proveniência do protótipo.
+prov:Entity a owl:Class ;
+	rdfs:comment "Nesta ontologia, é reutilizada como superclasse das interpretações e articulações narrativas curatoriais e para representar as entidades utilizadas como suas fontes, incluindo registros catalográficos da Europeana, realizações digitais dos filmes observados, interpretações curatoriais e fontes documentais externas. As relações de derivação são registradas por prov:wasDerivedFrom."@pt .
+prov:Agent a owl:Class ;
+	rdfs:comment "Nesta ontologia, é reutilizada para identificar os responsáveis pelas interpretações e articulações narrativas curatoriais, relacionados a elas por prov:wasAttributedTo. Não se confunde automaticamente com tnt:Agent, utilizada para os agentes associados aos objetos culturais e seus contextos."@pt .
+prov:Person a owl:Class ;
+	rdfs:subClassOf prov:Agent ;
+	rdfs:comment "Subclasse de prov:Agent reutilizada para representar pessoas responsáveis pelas interpretações e articulações narrativas curatoriais. No protótipo atual, identifica o pesquisador responsável pela curadoria como autor das interpretações e articulações, sem restringir a classe exclusivamente a ele."@pt .
+
+tnt:Agent
+	rdf:type owl:Class ;
+	rdfs:label "Agent"@en ;
+	rdfs:label "Agente"@pt ;
+	rdfs:comment "Represents a person, group or organization associated with the creation, publication or contextualization of cultural objects and narratives."@en ;
+	rdfs:comment "Representa uma pessoa, grupo ou organização associada à criação, publicação ou contextualização de objetos culturais e narrativas."@pt .
+
+tnt:Place
+	rdf:type owl:Class ;
+	rdfs:label "Place"@en ;
+	rdfs:label "Lugar"@pt ;
+	rdfs:comment "Represents a geographic location associated with cultural objects, events or narratives."@en ;
+	rdfs:comment "Representa uma localização geográfica associada a objetos culturais, eventos ou narrativas."@pt .
+
+tnt:Event
+	rdf:type owl:Class ;
+	rdfs:label "Event"@en ;
+	rdfs:label "Evento"@pt ;
+	rdfs:comment "Represents a historical, social or cultural event, or a curated historical-thematic category, related to cultural objects and thematic narratives."@en ;
+	rdfs:comment "Representa um acontecimento histórico, social ou cultural, ou uma categoria histórico-temática curatorial, relacionada a objetos culturais e narrativas temáticas."@pt .
+
+tnt:TimeSpan
+	rdf:type owl:Class ;
+	rdfs:label "Time Span"@en ;
+	rdfs:label "Período Temporal"@pt ;
+	rdfs:comment "Represents a temporal interval associated with cultural objects, events or narratives."@en ;
+	rdfs:comment "Representa um intervalo temporal associado a objetos culturais, eventos ou narrativas."@pt .
+
+tnt:Collection
+	rdf:type owl:Class ;
+	rdfs:label "Collection"@en ;
+	rdfs:label "Coleção"@pt ;
+	rdfs:comment "Represents an aggregation of cultural objects maintained by an institution or curated for a specific purpose."@en ;
+	rdfs:comment "Representa um conjunto de objetos culturais mantidos por uma instituição ou organizados para uma finalidade específica."@pt .
+
+
+#################################################################
+# Propriedades de dados
+#################################################################
+
+################################################################################################################
+# Datatype Properties — CulturalObject
+################################################################################################################
+
+tnt:sourceIdentifier a owl:DatatypeProperty ;
+	rdfs:domain tnt:CulturalObject ;
+	rdfs:range xsd:string ;
+	rdfs:label "identificador na fonte"@pt ;
+	rdfs:label "source identifier"@en ;
+	rdfs:comment "Identificador atribuído ao objeto cultural na fonte de dados original."@pt .
+
+tnt:title a owl:DatatypeProperty ;
+	rdfs:domain tnt:CulturalObject ;
+	rdfs:range xsd:string ;
+	rdfs:label "título"@pt ;
+	rdfs:label "title"@en ;
+	rdfs:comment "Título atribuído ao objeto cultural."@pt .
+
+tnt:description a owl:DatatypeProperty ;
+	rdfs:domain tnt:CulturalObject ;
+	rdfs:range xsd:string ;
+	rdfs:label "descrição"@pt ;
+	rdfs:label "description"@en ;
+	rdfs:comment "Descrição textual do objeto cultural."@pt .
+
+tnt:descriptionLanguage a owl:DatatypeProperty ;
+	rdfs:domain tnt:CulturalObject ;
+	rdfs:range xsd:language ;
+	rdfs:label "língua da descrição"@pt ;
+	rdfs:label "description language"@en ;
+	rdfs:comment "Sigla da língua associada à descrição textual do objeto cultural."@pt .
+
+tnt:sourceURI a owl:DatatypeProperty ;
+	rdfs:domain tnt:CulturalObject ;
+	rdfs:range xsd:anyURI ;
+	rdfs:label "URI da fonte"@pt ;
+	rdfs:label "source URI"@en ;
+	rdfs:comment "Endereço web do registro original do objeto cultural."@pt .
+
+################################################################################################################
+# Datatype Properties — MediaRealization
+################################################################################################################
+
+tnt:mediaURL a owl:DatatypeProperty ;
+	rdfs:domain tnt:MediaRealization ;
+	rdfs:range xsd:anyURI ;
+	rdfs:label "URL da mídia"@pt ;
+	rdfs:label "media URL"@en ;
+	rdfs:comment "Endereço web da realização digital da mídia."@pt ;
+	skos:note "Metadados provindos do campo [edmIsShownBy] na Europeana."@pt .
+
+tnt:rightsStatementLiteral a owl:DatatypeProperty ;
+	rdfs:domain tnt:MediaRealization ;
+	rdfs:range xsd:string ;
+	rdfs:label "declaração textual de direitos"@pt ;
+	rdfs:label "rights statement literal"@en ;
+	rdfs:comment "Declaração textual de direitos associada à realização digital."@pt ;
+	skos:note "Metadados provindos do campo [rights] na Europeana."@pt .
+
+tnt:accessLevel a owl:DatatypeProperty ;
+	rdfs:domain tnt:MediaRealization ;
+	rdfs:range xsd:string ;
+	rdfs:label "nível de acesso"@pt ;
+	rdfs:label "access level"@en ;
+	rdfs:comment "Indica se a realização digital possui acesso aberto, restrito ou desconhecido."@pt ;
+	skos:note "Metadados provindos do campo [rights] na Europeana."@pt .
+
+################################################################################################################
+# Datatype Properties — MediaNarrative
+################################################################################################################
+
+tnt:narrativeTitle a owl:DatatypeProperty ;
+	rdfs:domain tnt:MediaNarrative ;
+	rdfs:range xsd:string ;
+	rdfs:label "título da narrativa"@pt ;
+	rdfs:label "narrative title"@en ;
+	rdfs:comment "Título atribuído à narrativa midiática."@pt .
+
+tnt:narrativeDescription a owl:DatatypeProperty ;
+	rdfs:domain tnt:MediaNarrative ;
+	rdfs:range xsd:string ;
+	rdfs:label "descrição da narrativa"@pt ;
+	rdfs:label "narrative description"@en ;
+	rdfs:comment "Descrição textual do percurso narrativo e de sua lógica temática."@pt .
+
+tnt:narrativeQuestion a owl:DatatypeProperty ;
+	rdfs:domain tnt:MediaNarrative ;
+	rdfs:range xsd:string ;
+	rdfs:label "pergunta narrativa"@pt ;
+	rdfs:label "narrative question"@en ;
+	rdfs:comment "Pergunta curatorial que orienta a construção da narrativa midiática."@pt .
+
+tnt:narrativeInclusionCriteria a owl:DatatypeProperty ;
+	rdfs:domain tnt:MediaNarrative ;
+	rdfs:range xsd:string ;
+	rdfs:label "critérios de inclusão da narrativa"@pt ;
+	rdfs:label "narrative inclusion criteria"@en ;
+	rdfs:comment "Critérios curatoriais utilizados para incluir objetos culturais na narrativa midiática."@pt .
+
+tnt:narrativeRationale a owl:DatatypeProperty ;
+	rdfs:domain tnt:MediaNarrative ;
+	rdfs:range xsd:string ;
+	rdfs:label "justificativa narrativa"@pt ;
+	rdfs:label "narrative rationale"@en ;
+	rdfs:comment "Justificativa curatorial ou semântica para a construção da narrativa midiática."@pt .
+
+tnt:narrativeIntroduction a owl:DatatypeProperty ;
+	rdfs:domain tnt:MediaNarrative ;
+	rdfs:range xsd:string ;
+	rdfs:label "introdução da narrativa"@pt ;
+	rdfs:label "narrative introduction"@en ;
+	rdfs:comment "Registra o texto integral de abertura do Trajeto Narrativo Temático, apresentando o contexto e o percurso geral da narrativa, sem se restringir à interpretação de um objeto cultural específico."@pt .
+
+tnt:narrativeConclusion a owl:DatatypeProperty ;
+	rdfs:domain tnt:MediaNarrative ;
+	rdfs:range xsd:string ;
+	rdfs:label "conclusão da narrativa"@pt ;
+	rdfs:label "narrative conclusion"@en ;
+	rdfs:comment "Registra o texto integral de encerramento do Trajeto Narrativo Temático, reunindo seus resultados e reflexões sobre o conjunto dos objetos e a construção curatorial."@pt .
+
+################################################################################################################
+# Datatype Properties — CuratorialNarrativeInterpretation
+################################################################################################################
+
+tnt:narrativeOrder a owl:DatatypeProperty ;
+	rdfs:domain tnt:CuratorialNarrativeInterpretation ;
+	rdfs:range xsd:positiveInteger ;
+	rdfs:label "Ordem no trajeto narrativo"@pt ;
+	rdfs:label "narrative order"@en ;
+	rdfs:comment "Registra a posição do objeto interpretado na sequência de um Trajeto Narrativo Temático específico."@pt .
+
+tnt:curatorialText a owl:DatatypeProperty ;
+	rdfs:domain tnt:CuratorialNarrativeInterpretation ;
+	rdfs:range rdf:langString ;
+	rdfs:label "texto curatorial"@pt ;
+	rdfs:label "curatorial text"@en ;
+	rdfs:comment "Registra a redação curatorial completa referente ao objeto no contexto do trajeto, articulando metadados, observação direta quando realizada, fontes externas e interpretação autoral, com suas citações e atribuições preservadas."@pt .
+
+################################################################################################################
+# Datatype Properties — CuratorialNarrativeArticulation
+################################################################################################################
+
+tnt:curatorialRationale a owl:DatatypeProperty ;
+	rdfs:domain tnt:CuratorialNarrativeArticulation ;
+	rdfs:range rdf:langString ;
+	rdfs:label "justificativa curatorial"@pt ;
+	rdfs:label "curatorial rationale"@en ;
+	rdfs:comment "Registra a justificativa breve de uma articulação narrativo-curatorial específica, em português, sem substituir os textos curatoriais integrais dos objetos no contexto do Trajeto Narrativo Temático."@pt .
+
+################################################################################################################
+# Propriedade externa reutilizada — Dublin Core
+################################################################################################################
+
+dcterms:created a owl:DatatypeProperty ;
+	rdfs:range rdfs:Literal ;
+	rdfs:label "data de criação"@pt ;
+	rdfs:label "date created"@en ;
+	rdfs:comment "Data de criação do recurso. Neste protótipo, é utilizada nas CNI e CNA com valores xsd:date."@pt .
+
+################################################################################################################
+# Datatype Properties — Agent
+################################################################################################################
+
+tnt:agentName a owl:DatatypeProperty ;
+	rdfs:domain tnt:Agent ;
+	rdfs:range xsd:string ;
+	rdfs:label "nome do agente"@pt ;
+	rdfs:label "agent name"@en ;
+	rdfs:comment "Nome de pessoa, grupo ou organização associada ao objeto cultural ou à narrativa."@pt ;
+	skos:note "Metadados provindos do campo dcCreator na Europeana."@pt .
+
+tnt:agentRoleLiteral a owl:DatatypeProperty ;
+	rdfs:domain tnt:Agent ;
+	rdfs:range xsd:string ;
+	rdfs:label "papel do agente"@pt ;
+	rdfs:label "agent role"@en ;
+	rdfs:comment "Descrição textual do papel exercido pelo agente, como criador, editor, provedor ou instituição."@pt ;
+	skos:note "Europeana não provém metadados para este campo; foi necessária curadoria manual."@pt .
+
+################################################################################################################
+# Datatype Properties — Place
+################################################################################################################
+
+tnt:placeName a owl:DatatypeProperty ;
+	rdfs:domain tnt:Place ;
+	rdfs:range xsd:string ;
+	rdfs:label "nome do lugar"@pt ;
+	rdfs:label "place name"@en ;
+	rdfs:comment "Nome do lugar associado ao objeto cultural, evento ou narrativa."@pt ;
+	skos:note "Metadados provindos do campo [edmPlaceLabelLangAware] na Europeana."@pt	.
+
+tnt:placeExternalUri a owl:DatatypeProperty ;
+	rdfs:domain tnt:Place ;
+	rdfs:range xsd:anyURI ;
+	rdfs:label "URI externa do lugar"@pt ;
+	rdfs:label "place external URI"@en ;
+	rdfs:comment "URI de autoridade externa associada ao lugar, como um registro do Getty Thesaurus of Geographic Names."@pt ;
+	skos:note "Campo criado por enriquecimento curatorial no VSCode a partir da reconciliação de placeNameEn1 com o Getty Thesaurus of Geographic Names."@pt .
+
+################################################################################################################
+# Datatype Properties — Event
+################################################################################################################
+
+tnt:eventName a owl:DatatypeProperty ;
+	rdfs:domain tnt:Event ;
+	rdfs:range xsd:string ;
+	rdfs:label "nome do evento"@pt ;
+	rdfs:label "event name"@en ;
+	rdfs:comment "Nome do acontecimento histórico, social ou cultural."@pt ;
+	skos:note "Europeana não provém metadados para este campo; foi necessária curadoria manual."@pt .
+
+tnt:eventDescription a owl:DatatypeProperty ;
+    rdfs:domain tnt:Event ;
+    rdfs:range xsd:string ;
+    rdfs:label "descrição do evento"@pt ;
+    rdfs:label "event description"@en ;
+    rdfs:comment "Descrição textual do evento associado ao objeto cultural ou à narrativa."@pt .
+
+################################################################################################################
+# Datatype Properties — TimeSpan
+################################################################################################################
+
+tnt:beginDate a owl:DatatypeProperty ;
+	rdfs:domain tnt:TimeSpan ;
+	rdfs:range xsd:gYear ;
+	rdfs:label "data inicial"@pt ;
+	rdfs:label "begin date"@en ;
+	rdfs:comment "Data inicial do intervalo temporal."@pt ;
+	skos:note "Metadados provindos do campo [year] na Europeana."@pt .
+
+tnt:endDate a owl:DatatypeProperty ;
+	rdfs:domain tnt:TimeSpan ;
+	rdfs:range xsd:gYear ;
+	rdfs:label "data final"@pt ;
+	rdfs:label "end date"@en ;
+	rdfs:comment "Data final do intervalo temporal."@pt ;
+	skos:note "Metadados provindos do campo [year] na Europeana."@pt .
+
+################################################################################################################
+# Datatype Properties — Collection
+################################################################################################################
+
+tnt:collectionName a owl:DatatypeProperty ;
+	rdfs:domain tnt:Collection ;
+	rdfs:range xsd:string ;
+	rdfs:label "nome da coleção"@pt ;
+	rdfs:label "collection name"@en ;
+	rdfs:comment "Nome da coleção ou agregação institucional."@pt ;
+	skos:note "Metadados provindos do campo [europeanaCollectionName] na Europeana."@pt .
+
+################################################################################################################
+
+# Propriedades de objeto
+# Propriedades inversas nos objetos:
+# Objeto Cultural ------> Coleção
+# Coleção ------> Objeto Cultural
+#
+# Objeto Cultural ------> Narrativa
+# Narrativa ------> Objeto Cultural
+#
+# Objeto Cultural ------> Realização
+# Realização ------> Objeto Cultural
+#################################################################
+
+################################################################################################################
+# Object Properties — CulturalObject
+################################################################################################################
+
+tnt:hasMediaRealization a owl:ObjectProperty ;
+rdfs:domain tnt:CulturalObject ;
+rdfs:range tnt:MediaRealization ;
+rdfs:label "tem realização da mídia"@pt ;
+rdfs:label "has media realization"@en ;
+rdfs:comment "Relaciona um objeto cultural à sua realização digital, como imagem, arquivo, documento, vídeo, áudio ou manifestação digital equivalente."@pt .
+
+tnt:createdBy a owl:ObjectProperty ;
+rdfs:domain tnt:CulturalObject ;
+rdfs:range tnt:Agent ;
+rdfs:label "criado por"@pt ;
+rdfs:label "created by"@en ;
+rdfs:comment "Relaciona um objeto cultural ao agente responsável por sua criação."@pt .
+
+tnt:producedBy a owl:ObjectProperty ;
+rdfs:domain tnt:CulturalObject ;
+rdfs:range tnt:Agent ;
+rdfs:label "produzido por"@pt ;
+rdfs:label "produced by"@en ;
+rdfs:comment "Relaciona um objeto cultural ao agente responsável por sua produção, publicação ou disponibilização."@pt .
+
+tnt:associatedWithPlace a owl:ObjectProperty ;
+rdfs:domain tnt:CulturalObject ;
+rdfs:range tnt:Place ;
+rdfs:label "associado a lugar"@pt ;
+rdfs:label "associated with place"@en ;
+rdfs:comment "Relaciona um objeto cultural a um lugar associado à sua criação, circulação, representação ou contexto histórico."@pt .
+
+tnt:associatedWithTimeSpan a owl:ObjectProperty ;
+rdfs:domain tnt:CulturalObject ;
+rdfs:range tnt:TimeSpan ;
+rdfs:label "associado a período temporal"@pt ;
+rdfs:label "associated with time span"@en ;
+rdfs:comment "Relaciona um objeto cultural a um intervalo temporal associado à sua criação, circulação ou contexto histórico."@pt .
+
+tnt:associatedWithEvent a owl:ObjectProperty ;
+rdfs:domain tnt:CulturalObject ;
+rdfs:range tnt:Event ;
+rdfs:label "associado a evento"@pt ;
+rdfs:label "associated with event"@en ;
+rdfs:comment "Relaciona um objeto cultural a um acontecimento histórico, social ou cultural."@pt .
+
+tnt:belongsToCollection a owl:ObjectProperty ;
+rdfs:domain tnt:CulturalObject ;
+rdfs:range tnt:Collection ;
+rdfs:label "pertence à coleção"@pt ;
+rdfs:label "belongs to collection"@en ;
+rdfs:comment "Relaciona um objeto cultural à coleção, agregação ou conjunto institucional ao qual pertence."@pt .
+
+tnt:hasTheme a owl:ObjectProperty ;
+rdfs:domain tnt:CulturalObject ;
+rdfs:range skos:Concept ;
+rdfs:label "tem tema"@pt ;
+rdfs:label "has theme"@en ;
+rdfs:comment "Relaciona um objeto cultural a um conceito temático de vocabulário controlado."@pt .
+
+tnt:hasObjectType a owl:ObjectProperty ;
+rdfs:domain tnt:CulturalObject ;
+rdfs:range skos:Concept ;
+rdfs:label "tem tipo de objeto"@pt ;
+rdfs:label "has object type"@en ;
+rdfs:comment "Relaciona um objeto cultural a um conceito de tipo de objeto, como cartaz, fotografia, manuscrito, filme ou objeto tridimensional."@pt .
+
+tnt:participatesInNarrative a owl:ObjectProperty ;
+rdfs:domain tnt:CulturalObject ;
+rdfs:range tnt:MediaNarrative ;
+rdfs:label "participa da narrativa"@pt ;
+rdfs:label "participates in narrative"@en ;
+rdfs:comment "Relaciona um objeto cultural a uma narrativa midiática ou Trajeto Narrativo Temático do qual participa."@pt .
+
+################################################################################################################
+# Object Properties — MediaRealization
+################################################################################################################
+
+tnt:realizes a owl:ObjectProperty ;
+rdfs:domain tnt:MediaRealization ;
+rdfs:range tnt:CulturalObject ;
+rdfs:label "realiza"@pt ;
+rdfs:label "realizes"@en ;
+rdfs:comment "Relaciona uma realização digital ao objeto cultural que ela materializa ou representa digitalmente."@pt ;
+	owl:inverseOf tnt:hasMediaRealization .
+
+tnt:hasMediaType a owl:ObjectProperty ;
+rdfs:domain tnt:MediaRealization ;
+rdfs:range skos:Concept ;
+rdfs:label "tem tipo de mídia"@pt ;
+rdfs:label "has media type"@en ;
+rdfs:comment "Relaciona uma realização digital a um conceito de tipo de mídia, como imagem, texto, vídeo, áudio ou objeto 3D."@pt .
+
+tnt:hasRightsStatus a owl:ObjectProperty ;
+rdfs:domain tnt:MediaRealization ;
+rdfs:range skos:Concept ;
+rdfs:label "tem status de direitos"@pt ;
+rdfs:label "has rights status"@en ;
+rdfs:comment "Relaciona uma realização digital a um conceito de status de direitos de uso."@pt .
+
+tnt:hasLanguage a owl:ObjectProperty ;
+rdfs:domain tnt:MediaRealization ;
+rdfs:range skos:Concept ;
+rdfs:label "tem idioma"@pt ;
+rdfs:label "has language"@en ;
+rdfs:comment "Relaciona uma realização digital a um conceito de idioma."@pt .
+
+tnt:providedBy a owl:ObjectProperty ;
+rdfs:domain tnt:MediaRealization ;
+rdfs:range tnt:Agent ;
+rdfs:label "fornecida por"@pt ;
+rdfs:label "provided by"@en ;
+rdfs:comment "Relaciona uma realização digital ao agente ou instituição que a fornece, hospeda ou disponibiliza."@pt .
+
+################################################################################################################
+# Object Properties — MediaNarrative
+################################################################################################################
+
+tnt:connectsObject a owl:ObjectProperty ;
+rdfs:domain tnt:MediaNarrative ;
+rdfs:range tnt:CulturalObject ;
+rdfs:label "conecta objeto"@pt ;
+rdfs:label "connects object"@en ;
+rdfs:comment "Relaciona uma narrativa midiática aos objetos culturais que compõem o Trajeto Narrativo Temático."@pt ;
+owl:inverseOf tnt:participatesInNarrative .
+
+tnt:hasNarrativeTheme a owl:ObjectProperty ;
+rdfs:domain tnt:MediaNarrative ;
+rdfs:range skos:Concept ;
+rdfs:label "tem tema narrativo"@pt ;
+rdfs:label "has narrative theme"@en ;
+rdfs:comment "Relaciona uma narrativa midiática a conceitos temáticos que estruturam seu percurso narrativo."@pt .
+
+tnt:relatedToEvent a owl:ObjectProperty ;
+rdfs:domain tnt:MediaNarrative ;
+rdfs:range tnt:Event ;
+rdfs:label "relacionada a evento"@pt ;
+rdfs:label "related to event"@en ;
+rdfs:comment "Relaciona uma narrativa midiática a acontecimentos históricos, sociais ou culturais relevantes para sua construção."@pt .
+
+tnt:relatedToAgent a owl:ObjectProperty ;
+rdfs:domain tnt:MediaNarrative ;
+rdfs:range tnt:Agent ;
+rdfs:label "relacionada a agente"@pt ;
+rdfs:label "related to agent"@en ;
+rdfs:comment "Relaciona uma narrativa midiática a agentes relevantes para sua construção, interpretação ou contextualização."@pt .
+
+tnt:relatedToPlace a owl:ObjectProperty ;
+rdfs:domain tnt:MediaNarrative ;
+rdfs:range tnt:Place ;
+rdfs:label "relacionada a lugar"@pt ;
+rdfs:label "related to place"@en ;
+rdfs:comment "Relaciona uma narrativa midiática a lugares significativos para sua construção ou interpretação."@pt .
+
+tnt:hasTimeSpan a owl:ObjectProperty ;
+rdfs:domain tnt:MediaNarrative ;
+rdfs:range tnt:TimeSpan ;
+rdfs:label "tem período temporal"@pt ;
+rdfs:label "has time span"@en ;
+rdfs:comment "Relaciona uma narrativa midiática ao intervalo temporal que estrutura ou contextualiza seu percurso."@pt .
+
+################################################################################################################
+# Object Properties — CuratorialNarrativeInterpretation
+################################################################################################################
+
+tnt:interpretsObject a owl:ObjectProperty ;
+	rdfs:domain tnt:CuratorialNarrativeInterpretation ;
+	rdfs:range tnt:CulturalObject ;
+	rdfs:label "interpreta objeto"@pt ;
+	rdfs:label "interprets object"@en ;
+	rdfs:comment "Relaciona uma interpretação narrativa curatorial ao objeto cultural interpretado."@pt .
+
+tnt:interpretationOfNarrative a owl:ObjectProperty ;
+	rdfs:domain tnt:CuratorialNarrativeInterpretation ;
+	rdfs:range tnt:MediaNarrative ;
+	rdfs:label "interpretação no contexto da narrativa"@pt ;
+	rdfs:label "interpretation in the context of a narrative"@en ;
+	rdfs:comment "Relaciona uma interpretação narrativa curatorial à narrativa midiática em cujo contexto ela foi elaborada."@pt .
+
+################################################################################################################
+# Object Properties — CuratorialNarrativeArticulation
+################################################################################################################
+
+# As CNI participantes são recuperáveis pelos objetos e pela narrativa.
+# Quando uma CNI fundamenta diretamente uma CNA, a derivação também
+# pode ser registrada por prov:wasDerivedFrom.
+
+tnt:sourceObject a owl:ObjectProperty ;
+	rdfs:domain tnt:CuratorialNarrativeArticulation ;
+	rdfs:range tnt:CulturalObject ;
+	rdfs:label "objeto de origem"@pt ;
+	rdfs:label "source object"@en ;
+	rdfs:comment "Relaciona uma articulação narrativo-curatorial ao objeto cultural identificado como sua origem."@pt .
+
+tnt:targetObject a owl:ObjectProperty ;
+	rdfs:domain tnt:CuratorialNarrativeArticulation ;
+	rdfs:range tnt:CulturalObject ;
+	rdfs:label "objeto de destino"@pt ;
+	rdfs:label "target object"@en ;
+	rdfs:comment "Relaciona uma articulação narrativo-curatorial ao objeto cultural identificado como seu destino."@pt .
+
+tnt:occursInNarrative a owl:ObjectProperty ;
+	rdfs:domain tnt:CuratorialNarrativeArticulation ;
+	rdfs:range tnt:MediaNarrative ;
+	rdfs:label "ocorre na narrativa"@pt ;
+	rdfs:label "occurs in narrative"@en ;
+	rdfs:comment "Relaciona uma articulação narrativo-curatorial ao Trajeto Narrativo Temático em cujo contexto ela foi estabelecida."@pt .
+
+tnt:hasArticulationType a owl:ObjectProperty ;
+	rdfs:domain tnt:CuratorialNarrativeArticulation ;
+	rdfs:range skos:Concept ;
+	rdfs:label "tem tipo de articulação"@pt ;
+	rdfs:label "has articulation type"@en ;
+	rdfs:comment "Relaciona uma articulação narrativo-curatorial ao conceito que caracteriza seu tipo no vocabulário de articulações narrativo-curatoriais."@pt .
+
+################################################################################################################
+# Propriedades externas reutilizadas — PROV-O
+################################################################################################################
+
+# Declarações básicas dos termos reutilizados, sem importar a ontologia inteira.
+# Domínios e alcances gerais de PROV-O são preservados.
+prov:wasDerivedFrom a owl:ObjectProperty ;
+	rdfs:domain prov:Entity ;
+	rdfs:range prov:Entity .
+
+prov:wasAttributedTo a owl:ObjectProperty ;
+	rdfs:domain prov:Entity ;
+	rdfs:range prov:Agent .
+
+################################################################################################################
+# Object Properties — Agent
+################################################################################################################
+
+# Nenhuma propriedade de objeto específica com domínio tnt:Agent foi declarada nesta versão.
+# Agentes são referenciados por propriedades de outras classes, como tnt:createdBy, tnt:producedBy, tnt:relatedToAgent e tnt:providedBy.
+
+################################################################################################################
+# Object Properties — Place
+################################################################################################################
+
+tnt:hasCountry a owl:ObjectProperty ;
+rdfs:domain tnt:Place ;
+rdfs:range skos:Concept ;
+rdfs:label "tem país"@pt ;
+rdfs:label "has country"@en ;
+rdfs:comment "Relaciona um lugar a um conceito de país em vocabulário controlado."@pt .
+
+################################################################################################################
+# Object Properties — Event
+################################################################################################################
+
+tnt:occurredInPlace a owl:ObjectProperty ;
+rdfs:domain tnt:Event ;
+rdfs:range tnt:Place ;
+rdfs:label "ocorreu em lugar"@pt ;
+rdfs:label "occurred in place"@en ;
+rdfs:comment "Relaciona um evento ao lugar em que ocorreu ou ao qual está historicamente associado."@pt .
+
+tnt:eventTimeSpan a owl:ObjectProperty ;
+rdfs:domain tnt:Event ;
+rdfs:range tnt:TimeSpan ;
+rdfs:label "período temporal do evento"@pt ;
+rdfs:label "event time span"@en ;
+rdfs:comment "Relaciona um evento ao intervalo temporal em que ocorreu."@pt .
+
+################################################################################################################
+# Object Properties — TimeSpan
+################################################################################################################
+
+# Nenhuma propriedade de objeto específica com domínio tnt:TimeSpan foi declarada nesta versão.
+# Intervalos temporais são referenciados por outras classes por meio de propriedades como tnt:associatedWithTimeSpan, tnt:hasTimeSpan e tnt:eventTimeSpan.
+
+################################################################################################################
+# Object Properties — Collection
+################################################################################################################
+
+tnt:includesObject a owl:ObjectProperty ;
+rdfs:domain tnt:Collection ;
+rdfs:range tnt:CulturalObject ;
+rdfs:label "inclui objeto"@pt ;
+rdfs:label "includes object"@en ;
+rdfs:comment "Relaciona uma coleção aos objetos culturais que a compõem."@pt ;
+owl:inverseOf tnt:belongsToCollection .
+
+tnt:collectionProvidedBy a owl:ObjectProperty ;
+rdfs:domain tnt:Collection ;
+rdfs:range tnt:Agent ;
+rdfs:label "coleção fornecida por"@pt ;
+rdfs:label "collection provided by"@en ;
+rdfs:comment "Relaciona uma coleção ao agente ou instituição responsável por sua disponibilização ou agregação."@pt .
+
+
+
+
+
