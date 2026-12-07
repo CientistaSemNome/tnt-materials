@@ -8,9 +8,9 @@ O TNT Cinema e Memória da Primeira Guerra Mundial reúne onze objetos culturais
 
 | Pasta | Conteúdo |
 | --- | --- |
-| [TBox](TBox/TBox.ttl) | Dez classes próprias, duas classes reutilizadas da PROV-O (`prov:Entity` e `prov:Agent`), 30 propriedades de objeto e 28 propriedades de dados, incluindo propriedades externas reutilizadas. |
-| `ABox` | Quatro arquivos Turtle: `ABoxObjetos.ttl`, `ABoxTNT.ttl`, `ABoxInterpretacoes.ttl` e `ABoxArticulacoes.ttl`. Representam os objetos e suas entidades associadas, o trajeto, as interpretações e as articulações. |
-| [Vocabulários Controlados](<Vocabulários Controlados/VocabulariosControlados.ttl>) | Três esquemas SKOS: `WWIThemeScheme` (214 conceitos), `WWIRightsScheme` (14 conceitos) e `TNTArticulationScheme` (treze conceitos). |
+| [RDF/TBox](RDF/TBox/ontologia.ttl) | O arquivo `ontologia.ttl` declara dez classes próprias, duas classes reutilizadas da PROV-O (`prov:Entity` e `prov:Agent`), 30 propriedades de objeto e 28 propriedades de dados, incluindo propriedades externas reutilizadas. |
+| [RDF/ABox](RDF/ABox/) | Quatro arquivos Turtle: `ABoxObjetos.ttl`, `ABoxTNT.ttl`, `ABoxInterpretacoes.ttl` e `ABoxArticulacoes.ttl`. Representam os objetos e suas entidades associadas, o trajeto, as interpretações e as articulações. |
+| [RDF/CBox](RDF/CBox/VocabulariosControlados.ttl) | Camada de categorias e vocabulários controlados (*Categorical Box*), com três esquemas SKOS: `WWIThemeScheme` (214 conceitos), `WWIRightsScheme` (14 conceitos) e `TNTArticulationScheme` (treze conceitos). |
 | `Planilhas de dados curados` | Quatro CSV: `OCD.csv` (7.748 linhas e 31 colunas), `TNT.csv` (uma linha e catorze colunas), `Interpretacoes.csv` (onze linhas e onze colunas) e `Articulacoes.csv` (39 linhas e treze colunas). As contagens de linhas não incluem os cabeçalhos. |
 | [Arquivos individuais JSON](<Arquivos individuais JSON/>) | 78 respostas paginadas da Search API da Europeana, contendo os 7.748 registros do corpus. São arquivos por página de resultados, não um arquivo por objeto. Os valores da chave de API foram removidos para publicação. |
 | `Planilhas auditáveis para uso de IA` | Três CSV que documentam a criação e revisão de trinta categorias histórico-temáticas, a associação dos objetos a essas categorias e 68 candidatos à composição do trajeto. |
@@ -19,7 +19,9 @@ O TNT Cinema e Memória da Primeira Guerra Mundial reúne onze objetos culturais
 | [Interpretações do TNT Cinema e Memória](<Interpretações do TNT Cinema e Memória/CinemaEMemoria.md>) | Introdução, quadro dos onze objetos, interpretações integrais, fontes consultadas e encerramento do TNT. Permite a leitura sem depender dos códigos ou dos arquivos RDF; não inclui as 39 articulações e suas justificativas. |
 | [Organização hierárquica dos tipos de articulação narrativo-curatorial](<Organização hierárquica dos tipos de articulação narrativo-curatorial/OrganizacaoDosTiposDeArticulacao.md>) | Quadro dos treze conceitos do vocabulário de articulações, com conceitos superiores, definições e exemplos de aplicação ou possibilidades ilustrativas. As definições reproduzem o SKOS canônico. |
 
-A TBox declara a estrutura ontológica; os vocabulários organizam conceitos em SKOS; os módulos da ABox representam os recursos e suas relações. O SKOS é a referência canônica das definições dos tipos de articulação; o quadro em Markdown é um suporte de leitura.
+A pasta `RDF` reúne os seis arquivos RDF serializados em Turtle (`.ttl`), organizados em três componentes: TBox, que declara a estrutura ontológica (`TBox/ontologia.ttl`); CBox (*Categorical Box*), que reúne os três vocabulários controlados em SKOS (`CBox/VocabulariosControlados.ttl`); e ABox, que registra as instâncias e suas relações. As planilhas, consultas e demais materiais de apoio permanecem fora dessa pasta.
+
+Neste repositório, CBox designa uma separação organizacional e conceitual pela função classificatória dos vocabulários, não um novo tipo de entidade RDF: os conceitos SKOS continuam representados como indivíduos RDF. O SKOS é a referência canônica das definições dos tipos de articulação; o quadro em Markdown é um suporte de leitura.
 
 ## Respostas da Search API da Europeana
 
@@ -35,12 +37,12 @@ O campo `totalResults` foi mantido conforme recebido: o primeiro arquivo informa
 2. Importe os seis arquivos Turtle abaixo no mesmo repositório, no grafo padrão, para executar as consultas sem ajustes de grafos.
 
 ```text
-TBox/TBox.ttl
-Vocabulários Controlados/VocabulariosControlados.ttl
-ABox/ABoxObjetos.ttl
-ABox/ABoxTNT.ttl
-ABox/ABoxInterpretacoes.ttl
-ABox/ABoxArticulacoes.ttl
+RDF/TBox/ontologia.ttl
+RDF/CBox/VocabulariosControlados.ttl
+RDF/ABox/ABoxObjetos.ttl
+RDF/ABox/ABoxTNT.ttl
+RDF/ABox/ABoxInterpretacoes.ttl
+RDF/ABox/ABoxArticulacoes.ttl
 ```
 
 3. Abra [ConsultasSPARQL.md](<Consultas SPARQL/ConsultasSPARQL.md>) e copie o bloco de uma consulta, incluindo seus prefixos, para o editor SPARQL do GraphDB. Não cole o documento inteiro.
