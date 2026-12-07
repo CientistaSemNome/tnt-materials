@@ -12,6 +12,7 @@ O TNT Cinema e Memória da Primeira Guerra Mundial reúne onze objetos culturais
 | `ABox` | Quatro arquivos Turtle: `ABoxObjetos.ttl`, `ABoxTNT.ttl`, `ABoxInterpretacoes.ttl` e `ABoxArticulacoes.ttl`. Representam os objetos e suas entidades associadas, o trajeto, as interpretações e as articulações. |
 | [Vocabulários Controlados](<Vocabulários Controlados/VocabulariosControlados.ttl>) | Três esquemas SKOS: `WWIThemeScheme` (214 conceitos), `WWIRightsScheme` (14 conceitos) e `TNTArticulationScheme` (treze conceitos). |
 | `Planilhas de dados curados` | Quatro CSV: `OCD.csv` (7.748 linhas e 31 colunas), `TNT.csv` (uma linha e catorze colunas), `Interpretacoes.csv` (onze linhas e onze colunas) e `Articulacoes.csv` (39 linhas e treze colunas). As contagens de linhas não incluem os cabeçalhos. |
+| [Arquivos individuais JSON](<Arquivos individuais JSON/>) | 78 respostas paginadas da Search API da Europeana, contendo os 7.748 registros do corpus. São arquivos por página de resultados, não um arquivo por objeto. Os valores da chave de API foram removidos para publicação. |
 | `Planilhas auditáveis para uso de IA` | Três CSV que documentam a criação e revisão de trinta categorias histórico-temáticas, a associação dos objetos a essas categorias e 68 candidatos à composição do trajeto. |
 | [Consultas SPARQL](<Consultas SPARQL/ConsultasSPARQL.md>) | Catorze questões de competência com suas consultas. Inclui os resultados fornecidos das execuções no GraphDB para QC1–QC5 e QC7–QC14; a QC6 apresenta a delimitação da demonstração no protótipo. |
 | [Diagrama](<Diagrama/Diagrama TNT artigo.png>) | Imagem PNG do modelo conceitual utilizado no artigo. |
@@ -19,6 +20,14 @@ O TNT Cinema e Memória da Primeira Guerra Mundial reúne onze objetos culturais
 | [Organização hierárquica dos tipos de articulação narrativo-curatorial](<Organização hierárquica dos tipos de articulação narrativo-curatorial/OrganizacaoDosTiposDeArticulacao.md>) | Quadro dos treze conceitos do vocabulário de articulações, com conceitos superiores, definições e exemplos de aplicação ou possibilidades ilustrativas. As definições reproduzem o SKOS canônico. |
 
 A TBox declara a estrutura ontológica; os vocabulários organizam conceitos em SKOS; os módulos da ABox representam os recursos e suas relações. O SKOS é a referência canônica das definições dos tipos de articulação; o quadro em Markdown é um suporte de leitura.
+
+## Respostas da Search API da Europeana
+
+Os arquivos `WWI-propaganda_001.json` a `WWI-propaganda_078.json`, na pasta `Arquivos individuais JSON`, preservam as respostas da Search API utilizadas na preparação do corpus: 77 páginas contêm cem registros cada, e a última contém 48. Os 7.748 identificadores distintos em `items[].id` correspondem aos identificadores da coluna `sourceRecordIdentifier` de `OCD.csv`.
+
+Para publicação, a chave foi substituída por `[CHAVE_API_REMOVIDA_PARA_PUBLICACAO]` no campo `apikey`, no parâmetro `wskey` das URLs e nos parâmetros de rastreamento que também a continham. Nas URLs, o marcador aparece codificado como `%5BCHAVE_API_REMOVIDA_PARA_PUBLICACAO%5D`. Os demais valores foram preservados; as URLs sanitizadas que exigem autenticação não são requisições prontas para execução sem uma chave própria.
+
+O campo `totalResults` foi mantido conforme recebido: o primeiro arquivo informa 278.386 resultados, e os demais informam 8.048. Esses valores não representam a quantidade de registros disponibilizados nesta pasta, que é de 7.748, conferida pela correspondência com `OCD.csv`; os arquivos, isoladamente, não permitem determinar a causa dessa divergência.
 
 ## Uso no GraphDB
 
@@ -37,7 +46,7 @@ ABox/ABoxArticulacoes.ttl
 3. Abra [ConsultasSPARQL.md](<Consultas SPARQL/ConsultasSPARQL.md>) e copie o bloco de uma consulta, incluindo seus prefixos, para o editor SPARQL do GraphDB. Não cole o documento inteiro.
 4. Execute a consulta e compare a tabela retornada com o resultado documentado. Os identificadores nos blocos `VALUES` selecionam o trajeto, os objetos ou as construções curatoriais utilizados em cada exemplo.
 
-As planilhas CSV permitem conferir os dados tabulares. Não é necessário importá-las para executar as consultas sobre os arquivos Turtle. O repositório disponibiliza arquivos para execução em ambiente próprio, não um serviço público de consulta.
+As planilhas CSV permitem conferir os dados tabulares, e os JSON permitem examinar os metadados recebidos da Europeana. Não é necessário importar os CSV ou os JSON para executar as consultas sobre os arquivos Turtle. O repositório disponibiliza arquivos para execução em ambiente próprio, não um serviço público de consulta.
 
 ## Representação e limites
 
