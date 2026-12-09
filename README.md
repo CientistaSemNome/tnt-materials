@@ -60,7 +60,6 @@ As planilhas CSV permitem conferir os dados tabulares, e os JSON permitem examin
 - Apenas um TNT está materializado. A QC6 exige comparar articulações entre narrativas distintas; essa possibilidade não foi demonstrada empiricamente no protótipo.
 - As planilhas incluem identificadores e campos auxiliares de mapeamento. A coluna `provenanceNote`, em `Articulacoes.csv`, é documentação textual complementar da fundamentação das articulações, não uma propriedade da ontologia nem um campo convertido em RDF.
 - As auditorias de IA documentam procedimentos de preparação e seleção. As categorias histórico-temáticas nelas registradas não constituem um quarto esquema SKOS distribuído neste recorte. Os esquemas auxiliares de agentes, lugares, coleções e categorias histórico-temáticas não integram este arquivo de vocabulários; as instâncias contextuais de agentes, lugares, coleções e eventos permanecem nas ABoxes.
-- Nenhuma das três planilhas de auditoria documenta a criação dos treze tipos de articulação narrativo-curatorial, que constituem uma elaboração autoral do pesquisador. A disponibilização das auditorias não valida automaticamente as classificações ou as candidaturas.
 
 ## Versão para avaliação
 
